@@ -18,10 +18,11 @@ import {
   TrainFront,
   X,
 } from 'lucide-react'
-import BasementPlan from '../components/BasementPlan'
+import StationImagePlan from '../components/StationImagePlan'
 import LinePill from '../components/LinePill'
 import { Screen, TopBar, Toggle } from '../components/ui'
-import { DC_LEVELS, buildBasementRoute } from '../data/districtCourtFloors'
+import { buildBasementRoute } from '../data/districtCourtFloors'
+import { STATION_LEVELS } from '../data/stationImages'
 import { LINES } from '../data/metroData'
 import { useTrip } from '../context/TripContext'
 import { useLanguage } from '../i18n/LanguageContext'
@@ -58,14 +59,13 @@ export default function Station() {
   const transferOut = !!(view?.transfer && fromLine === 'L1' && toLine !== 'L1')
   const purpleRide = [view?.firstRide, view?.lastRide].find((r) => r?.lineId === 'L1')
   const direction = purpleRide?.towards === 'L1_SWARGATE' ? 'Swargate' : 'PCMC'
-  const initialLevel = view?.transfer && !usesPurple ? 'ELEV' : 'UG'
+  const initialLevel = view?.transfer && !usesPurple ? 'L5' : 'L1'
 
   const [level, setLevel] = useState(initialLevel)
   const [mode, setMode] = useState(transferOut ? 'lift' : 'transfer')
   const [currentId, setCurrentId] = useState(stepFree ? 'l2' : 'e2')
   const [stepIndex, setStepIndex] = useState(0)
   const [helpOpen, setHelpOpen] = useState(false)
-  const [showExits, setShowExits] = useState(false)
 
   useEffect(() => {
     setLevel(initialLevel)
@@ -81,13 +81,30 @@ export default function Station() {
 
   useEffect(() => {
     setStepIndex(0)
-  }, [mode, currentId, direction])
+  }, [mode, currentId, direction, level])
 
+  const activeLevel = STATION_LEVELS.find((l) => l.id === level) || STATION_LEVELS[0]
   const steps = route.steps
-  const safeStep = Math.min(stepIndex, Math.max(0, steps.length - 1))
-  const step = steps[safeStep]
-  const isLast = steps.length > 0 && safeStep >= steps.length - 1
-  const activeLevel = DC_LEVELS.find((l) => l.id === level) || DC_LEVELS[0]
+  const levelSteps = level === 'L1'
+    ? steps
+    : [
+        {
+          title: t('You are on {level}', { level: t(activeLevel.short) }),
+          detail: t('Follow the blue route on this floor.'),
+          marker: 0,
+        },
+        {
+          title: t('Continue to the next level'),
+          detail: t('Use the level tabs to see the next floor.'),
+          marker: 'end',
+        },
+      ]
+  const viewSteps = mode === 'transfer' && level !== 'L1' ? levelSteps : steps
+  const safeStep = Math.min(stepIndex, Math.max(0, viewSteps.length - 1))
+  const step = viewSteps[safeStep]
+  const isLast = viewSteps.length > 0 && safeStep >= viewSteps.length - 1
+  const levelDistance = level === 'L1' ? route.distanceM : 25
+  const levelMinutes = level === 'L1' ? route.minutes : 1
   const modeMeta = MODE_META[mode] || MODE_META.transfer
   const ModeIcon = modeMeta.icon
 
@@ -117,7 +134,6 @@ export default function Station() {
   const openHelp = (nextMode) => {
     setMode(nextMode)
     if (nextMode === 'lift') setStepFree(true)
-    if (nextMode === 'exit' || nextMode === 'emergency') setShowExits(true)
     setStepIndex(0)
     setHelpOpen(false)
     flash(`${t('Routing to')} ${t(MODE_META[nextMode].label)}`)
@@ -192,39 +208,35 @@ export default function Station() {
 
         {/* Level tabs */}
         <div className="mt-2 flex gap-1.5 overflow-x-auto no-scrollbar">
-          {DC_LEVELS.map((l) => (
+          {STATION_LEVELS.map((l) => (
             <button
               key={l.id}
-              onClick={() => setLevel(l.id)}
-              className={`flex shrink-0 items-center gap-1 rounded-full border px-2.5 py-1.5 text-[9px] font-bold transition ${
+              onClick={() => { setLevel(l.id); setStepIndex(0) }}
+              className={`flex min-w-0 flex-1 items-center justify-center gap-1 rounded-full border px-1 py-1.5 text-[8px] font-bold transition ${
                 level === l.id ? 'border-[#4B1537] bg-[#4B1537] text-[#F7E8D0]' : 'border-[#C9A227]/40 bg-[#FFF9EF] text-[#6B4B58]'
               }`}
             >
-              <span className="h-1.5 w-1.5 rounded-full" style={{ background: l.color }} />
-              {t(l.short)}
+              <span className="h-1.5 w-1.5 shrink-0 rounded-full" style={{ background: l.color || '#7B1FA2' }} />
+              <span className="truncate">{t(l.short)}</span>
             </button>
           ))}
         </div>
 
-        {level === 'UG' ? (
-          <>
-            {/* Getting here / level ladder */}
+            {/* Getting here */}
             <div className="mt-2 flex items-center gap-1.5 rounded-xl border border-[#C9A227]/35 bg-[#FBF1DF] px-2.5 py-1.5 text-[8px] font-semibold text-[#7A5A49]">
               <span className="rounded-full bg-[#E7D4F2] px-1.5 py-0.5">{t('Pink platform')}</span>
               <ChevronRight size={10} />
               <span className="rounded-full bg-[#F3E2C1] px-1.5 py-0.5">{t('Concourse')}</span>
               <ChevronRight size={10} />
-              <span className="rounded-full bg-[#4B1537] px-1.5 py-0.5 text-[#F7E8D0]">{t('Basement')}</span>
-              <span className="ml-auto text-[8px] font-medium text-[#A68B78]">{t('Level 3 → B1')}</span>
+              <span className="rounded-full bg-[#4B1537] px-1.5 py-0.5 text-[#F7E8D0]">{t(activeLevel.short)}</span>
+              <span className="ml-auto text-[8px] font-medium text-[#A68B78]">{t('5 levels · lowest to highest')}</span>
             </div>
 
-            <BasementPlan
-              route={route}
+            <StationImagePlan
+              level={activeLevel}
               stepIndex={safeStep}
+              stepCount={Math.max(1, viewSteps.length)}
               stepFree={stepFree}
-              showExits={showExits}
-              direction={direction}
-              onNodeClick={pickNode}
               className="mt-2"
             />
 
@@ -247,10 +259,8 @@ export default function Station() {
             </div>
 
             <div className="mt-1.5 flex items-center justify-between px-1 text-[7.5px] font-semibold text-[#8A6E5E]">
-              <span>{t('Tap a facility or help point')}</span>
-              <button onClick={() => setShowExits((v) => !v)} className="flex items-center gap-1">
-                <span className={`h-2 w-2 rounded-full ${showExits ? 'bg-[#B0124B]' : 'border border-[#B0124B]'}`} /> {t('Emergency exits')}
-              </button>
+              <span>{t('Scroll & zoom the board · level tabs switch floors')}</span>
+              <span>{t('Red exits are on the board')}</span>
             </div>
 
             {/* Step card — stays above the bottom nav */}
@@ -284,17 +294,17 @@ export default function Station() {
                     <p className="mt-0.5 text-[9px] leading-snug text-[#8A6E5E]">{step?.detail}</p>
                   </div>
                   <div className="shrink-0 text-right">
-                    <div className="font-display text-[19px] font-bold leading-none text-[#3D1030]">{route.distanceM} m</div>
-                    <div className="text-[8px] text-[#8A6E5E]">~{route.minutes} {t('min')}</div>
+                    <div className="font-display text-[19px] font-bold leading-none text-[#3D1030]">{levelDistance} m</div>
+                    <div className="text-[8px] text-[#8A6E5E]">~{levelMinutes} {t('min')}</div>
                   </div>
                 </div>
 
                 <div className="mt-2 flex items-center gap-1.5">
-                  {steps.map((s, i) => (
+                  {viewSteps.map((s, i) => (
                     <span key={i} className={`h-1.5 rounded-full transition-all ${i <= safeStep ? 'bg-[#C9A227]' : 'bg-[#E7D2B3]'}`} style={{ width: i === safeStep ? 22 : 8 }} />
                   ))}
                   <span className="ml-auto text-[8px] font-semibold text-[#A68B78]">
-                    {safeStep + 1}/{steps.length}
+                    {safeStep + 1}/{viewSteps.length}
                   </span>
                 </div>
 
@@ -307,7 +317,7 @@ export default function Station() {
                       {mode === 'transfer' ? t('Continue to Purple Line') : t('Done')} <ArrowRight size={13} />
                     </button>
                   ) : (
-                    <button onClick={() => setStepIndex((s) => Math.min(steps.length - 1, s + 1))} className="btn-primary !py-2 !text-[10.5px]">
+                    <button onClick={() => setStepIndex((s) => Math.min(viewSteps.length - 1, s + 1))} className="btn-primary !py-2 !text-[10.5px]">
                       {t('Next step')} <ChevronRight size={13} />
                     </button>
                   )}
@@ -334,35 +344,6 @@ export default function Station() {
               </div>
             )}
             </div>
-          </>
-        ) : (
-          <div className="card mt-3 p-4">
-            <div className="flex items-center gap-2">
-              <span className="grid h-9 w-9 place-items-center rounded-xl" style={{ background: `${activeLevel.color}18`, color: activeLevel.color }}>
-                <MapPin size={17} />
-              </span>
-              <div>
-                <div className="text-[12px] font-bold text-[#2E1B24]">{t(activeLevel.label)}</div>
-                <div className="text-[8.5px] text-[#8A6E5E]">{t(activeLevel.detail)}</div>
-              </div>
-            </div>
-            <div className="mt-3 rounded-xl border border-dashed border-[#C9A227]/45 bg-[#FBF1DF] px-3 py-4 text-center">
-              <Info size={16} className="mx-auto text-[#8A5A16]" />
-              <div className="mt-1 text-[10px] font-bold text-[#5B3A12]">{t('Detailed floor plan coming next')}</div>
-              <div className="mt-0.5 text-[8.5px] text-[#8A6A3A]">
-                {t('Send this floor plan and the route will appear here.')}
-              </div>
-            </div>
-            {view?.transfer && !usesPurple && level === 'ELEV' && (
-              <div className="mt-2 rounded-lg bg-[#FCE7EF] px-2.5 py-2 text-[8.5px] leading-snug text-[#8A3A5A]">
-                {t('Pink → Aqua uses the elevated level. The basement plan below is the Purple Line level.')}
-              </div>
-            )}
-            <button onClick={() => setLevel('UG')} className="btn-primary mt-3 !py-2 !text-[10px]">
-              {t('Open basement plan')} <ArrowRight size={13} />
-            </button>
-          </div>
-        )}
 
         <p className="mt-3 flex items-center justify-center gap-1 text-center text-[7.5px] text-[#A68B78]">
           <Info size={9} /> {t('Simulation based on the station board. Follow on-site signs and staff.')}
