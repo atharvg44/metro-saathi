@@ -1,0 +1,40 @@
+{
+  "id": "district_court",
+  "title": "District Court interchange (formerly Civil Court)",
+  "simulation": true,
+  "disclaimer": "SIMULATION. This is a rough, illustrative cross-section built from public reports. It is not an official plan, not to scale, and may be wrong. Always follow the station's signs, lift buttons and staff.",
+  "sources": [
+    { "id": "S1", "label": "Pune Metro official station page", "url": "https://www.punemetrorail.org/station/District%20Court/", "says": "Underground interchange; Line 1 north-south underground, Line 2 east-west elevated; underground and elevated platforms connected by staircase, escalators and lifts; cut and cover; concourse level with atrium and entry (photos listed)." },
+    { "id": "S2", "label": "Wikipedia: District Court metro station (Pune)", "url": "https://en.wikipedia.org/wiki/District_Court_metro_station_(Pune)", "says": "Purple: island platform (Swargate / PCMC), underground, about 33 m deep, mezzanine with fare control. Aqua: elevated side platforms (Ramwadi / Vanaz) with mezzanine and crossover. Pink: side platforms (towards Maan / terminating). Escalators on the interchange floor. Platform numbers 1-6 are Wikipedia's, not confirmed by the operator." },
+    { "id": "S3", "label": "Elevator World, 20 Jan 2023", "url": "https://elevatorworld.com/news/daily-news/deep-metro-station-in-india-with-26-vt-units-nearly-complete", "says": "Maha Metro official quoted: 18 escalators and 8 lifts; depth 108.59 ft; 95 ft high ceiling letting in natural light." },
+    { "id": "S4", "label": "NBM&CW, 21 Jul 2023", "url": "https://www.nbmcw.com/news/metro-railways/pune-metro-lines-to-converge-at-single-building-in-civil-court-station.html", "says": "Decision to shift the Line 3 (Hinjewadi) station into the same building; earlier it was about 150 m away." }
+  ],
+  "conflicts": [
+    "How Line 3 (Pink) connects is reported differently: an older plan has a walkway of about 150 m (our network data uses this); a July 2023 report says Line 3 moves into the same building. Follow Line 3 signs.",
+    "The exact number of floors, which lift serves which floor, and escalator directions are NOT published. Levels below are simplified to four."
+  ],
+  "levels": [
+    { "id": "ELEV", "name": "Elevated platform level", "short": "Elevated platforms", "y": 62, "note": "Aqua (Line 2) and Pink (Line 3) platforms", "sources": ["S1", "S2"] },
+    { "id": "STREET", "name": "Street level", "short": "Street", "y": 152, "note": "Entrances and exits", "sources": ["S2"] },
+    { "id": "CONC", "name": "Concourse (interchange floor)", "short": "Concourse", "y": 242, "note": "Fare control, atrium, escalators", "sources": ["S1", "S2"] },
+    { "id": "UG", "name": "Underground platform level", "short": "Underground platforms", "y": 332, "note": "Purple (Line 1), about 33 m deep (reported)", "sources": ["S2", "S3"] }
+  ],
+  "nodes": [
+    { "id": "UG_PURPLE", "level": "UG", "x": 180, "label": "Purple Line platform (towards Swargate or PCMC)", "short": "Purple platform", "hint": "Island platform: one platform, trains to both Swargate and PCMC. Check the display for your direction." },
+    { "id": "CONC", "level": "CONC", "x": 180, "label": "Concourse (fare gates)", "short": "Concourse", "hint": "Look for signs to 'Aqua Line', 'Pink Line' or 'Exit'." },
+    { "id": "STREET", "level": "STREET", "x": 180, "label": "Street entrance / exit", "short": "Street", "hint": "Follow exit signs." },
+    { "id": "ELEV_AQUA_RAMWADI", "level": "ELEV", "x": 50, "label": "Aqua Line platform (towards Ramwadi)", "short": "Aqua to Ramwadi", "hint": "Side platform. Check the destination board for Ramwadi." },
+    { "id": "ELEV_AQUA_VANAZ", "level": "ELEV", "x": 140, "label": "Aqua Line platform (towards Vanaz)", "short": "Aqua to Vanaz", "hint": "Side platform on the other side of the tracks. Check the board for Vanaz." },
+    { "id": "ELEV_PINK_MAAN", "level": "ELEV", "x": 245, "label": "Pink Line platform (towards Maan)", "short": "Pink to Maan", "hint": "Puneri Metro, a separate operator and ticket. Follow Line 3 signs." },
+    { "id": "ELEV_PINK_ARRIVE", "level": "ELEV", "x": 318, "label": "Pink Line arrival platform (trains end here)", "short": "Pink arrival", "hint": "Pink Line trains terminate at this station." }
+  ],
+  "links": [
+    { "id": "L_UG_CONC", "a": "UG_PURPLE", "b": "CONC", "type": "vertical", "modes": ["escalator", "lift", "stairs"], "confidence": "reported", "sources": ["S1", "S2", "S3"] },
+    { "id": "L_CONC_STREET", "a": "CONC", "b": "STREET", "type": "vertical", "modes": ["escalator", "lift", "stairs"], "confidence": "assumed", "sources": ["S2"] },
+    { "id": "L_CONC_AQUA_R", "a": "CONC", "b": "ELEV_AQUA_RAMWADI", "type": "vertical", "modes": ["escalator", "lift", "stairs"], "confidence": "reported", "sources": ["S1", "S3"] },
+    { "id": "L_CONC_AQUA_V", "a": "CONC", "b": "ELEV_AQUA_VANAZ", "type": "vertical", "modes": ["escalator", "lift", "stairs"], "confidence": "reported", "sources": ["S1", "S3"] },
+    { "id": "L_AQUA_CROSS", "a": "ELEV_AQUA_RAMWADI", "b": "ELEV_AQUA_VANAZ", "type": "walk", "modes": ["walk"], "confidence": "reported", "sources": ["S2"], "text": "Cross over to the other Aqua platform using the mezzanine crossover (follow signs)." },
+    { "id": "L_AQUA_PINK", "a": "ELEV_AQUA_VANAZ", "b": "ELEV_PINK_MAAN", "type": "walk", "modes": ["walk"], "confidence": "conflicting", "sources": ["S2", "S4"], "text": "Walk to the Line 3 (Pink) station: reports say either a walkway of about 150 m or inside the same building. Follow Line 3 signs. You leave Maha Metro and need a Puneri Metro ticket." },
+    { "id": "L_PINK_CROSS", "a": "ELEV_PINK_MAAN", "b": "ELEV_PINK_ARRIVE", "type": "walk", "modes": ["walk"], "confidence": "reported", "sources": ["S2"], "text": "Cross between the two Pink platforms using the crossover (follow signs)." }
+  ]
+}

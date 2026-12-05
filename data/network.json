@@ -1,0 +1,2344 @@
+{
+ "stations": [
+  {
+   "id": "L1_PCMC",
+   "code": null,
+   "lines": [
+    "L1"
+   ],
+   "name": {
+    "en": "PCMC",
+    "hi": null,
+    "mr": "पिंपरी-चिंचवड महानगरपालिका"
+   },
+   "aliases": [
+    "Pimpri Chinchwad Municipal Corporation"
+   ],
+   "lat": null,
+   "lng": null,
+   "status": "open",
+   "access": {
+    "lift": "unknown",
+    "ramp": "unknown",
+    "escalator": "unknown"
+   },
+   "gates": [],
+   "platforms": [],
+   "source": "https://punemetrorail.org/ (journey planner station list, retrieved 2026-12-04); opening status from news/Wikipedia",
+   "verified": true
+  },
+  {
+   "id": "L1_SANT_TUKARAM_NAGAR",
+   "code": null,
+   "lines": [
+    "L1"
+   ],
+   "name": {
+    "en": "Sant Tukaram Nagar",
+    "hi": null,
+    "mr": "संत तुकाराम नगर"
+   },
+   "aliases": [],
+   "lat": null,
+   "lng": null,
+   "status": "open",
+   "access": {
+    "lift": "unknown",
+    "ramp": "unknown",
+    "escalator": "unknown"
+   },
+   "gates": [],
+   "platforms": [],
+   "source": "https://punemetrorail.org/ (journey planner station list, retrieved 2026-12-04); opening status from news/Wikipedia",
+   "verified": true
+  },
+  {
+   "id": "L1_NASHIK_PHATA",
+   "code": null,
+   "lines": [
+    "L1"
+   ],
+   "name": {
+    "en": "Nashik Phata (Bhosari)",
+    "hi": null,
+    "mr": "नाशिक फाटा"
+   },
+   "aliases": [
+    "Nashik Phata",
+    "Bhosari"
+   ],
+   "lat": null,
+   "lng": null,
+   "status": "open",
+   "access": {
+    "lift": "unknown",
+    "ramp": "unknown",
+    "escalator": "unknown"
+   },
+   "gates": [],
+   "platforms": [],
+   "source": "https://punemetrorail.org/ (journey planner station list, retrieved 2026-12-04); opening status from news/Wikipedia",
+   "verified": true
+  },
+  {
+   "id": "L1_KASARWADI",
+   "code": null,
+   "lines": [
+    "L1"
+   ],
+   "name": {
+    "en": "Kasarwadi",
+    "hi": null,
+    "mr": "कासारवाडी"
+   },
+   "aliases": [],
+   "lat": null,
+   "lng": null,
+   "status": "open",
+   "access": {
+    "lift": "unknown",
+    "ramp": "unknown",
+    "escalator": "unknown"
+   },
+   "gates": [],
+   "platforms": [],
+   "source": "https://punemetrorail.org/ (journey planner station list, retrieved 2026-12-04); opening status from news/Wikipedia",
+   "verified": true
+  },
+  {
+   "id": "L1_PHUGEWADI",
+   "code": null,
+   "lines": [
+    "L1"
+   ],
+   "name": {
+    "en": "Phugewadi",
+    "hi": null,
+    "mr": "फुगेवाडी"
+   },
+   "aliases": [],
+   "lat": null,
+   "lng": null,
+   "status": "open",
+   "access": {
+    "lift": "unknown",
+    "ramp": "unknown",
+    "escalator": "unknown"
+   },
+   "gates": [],
+   "platforms": [],
+   "source": "https://punemetrorail.org/ (journey planner station list, retrieved 2026-12-04); opening status from news/Wikipedia",
+   "verified": true
+  },
+  {
+   "id": "L1_DAPODI",
+   "code": null,
+   "lines": [
+    "L1"
+   ],
+   "name": {
+    "en": "Dapodi",
+    "hi": null,
+    "mr": "दापोडी"
+   },
+   "aliases": [],
+   "lat": null,
+   "lng": null,
+   "status": "open",
+   "access": {
+    "lift": "unknown",
+    "ramp": "unknown",
+    "escalator": "unknown"
+   },
+   "gates": [],
+   "platforms": [],
+   "source": "https://punemetrorail.org/ (journey planner station list, retrieved 2026-12-04); opening status from news/Wikipedia",
+   "verified": true
+  },
+  {
+   "id": "L1_BOPODI",
+   "code": null,
+   "lines": [
+    "L1"
+   ],
+   "name": {
+    "en": "Bopodi",
+    "hi": null,
+    "mr": "बोपोडी"
+   },
+   "aliases": [],
+   "lat": null,
+   "lng": null,
+   "status": "open",
+   "access": {
+    "lift": "unknown",
+    "ramp": "unknown",
+    "escalator": "unknown"
+   },
+   "gates": [],
+   "platforms": [],
+   "source": "https://punemetrorail.org/ (journey planner station list, retrieved 2026-12-04); opening status from news/Wikipedia",
+   "verified": true
+  },
+  {
+   "id": "L1_KHADKI",
+   "code": null,
+   "lines": [
+    "L1"
+   ],
+   "name": {
+    "en": "Khadki",
+    "hi": null,
+    "mr": "खडकी"
+   },
+   "aliases": [],
+   "lat": null,
+   "lng": null,
+   "status": "open",
+   "access": {
+    "lift": "unknown",
+    "ramp": "unknown",
+    "escalator": "unknown"
+   },
+   "gates": [],
+   "platforms": [],
+   "source": "https://punemetrorail.org/ (journey planner station list, retrieved 2026-12-04); opening status from news/Wikipedia",
+   "verified": true
+  },
+  {
+   "id": "L1_RANGE_HILL",
+   "code": null,
+   "lines": [
+    "L1"
+   ],
+   "name": {
+    "en": "Range Hill",
+    "hi": null,
+    "mr": "रेंज हिल्स"
+   },
+   "aliases": [
+    "Range Hills"
+   ],
+   "lat": null,
+   "lng": null,
+   "status": "closed",
+   "access": {
+    "lift": "unknown",
+    "ramp": "unknown",
+    "escalator": "unknown"
+   },
+   "gates": [],
+   "platforms": [],
+   "source": "https://punemetrorail.org/ (journey planner station list, retrieved 2026-12-04); opening status from news/Wikipedia",
+   "verified": false
+  },
+  {
+   "id": "L1_SHIVAJI_NAGAR",
+   "code": null,
+   "lines": [
+    "L1"
+   ],
+   "name": {
+    "en": "Shivaji Nagar",
+    "hi": null,
+    "mr": "शिवाजी नगर"
+   },
+   "aliases": [
+    "Shivajinagar"
+   ],
+   "lat": null,
+   "lng": null,
+   "status": "open",
+   "access": {
+    "lift": "unknown",
+    "ramp": "unknown",
+    "escalator": "unknown"
+   },
+   "gates": [],
+   "platforms": [],
+   "source": "https://punemetrorail.org/ (journey planner station list, retrieved 2026-12-04); opening status from news/Wikipedia",
+   "verified": true
+  },
+  {
+   "id": "MM_DISTRICT_COURT",
+   "code": null,
+   "lines": [
+    "L1",
+    "L2"
+   ],
+   "name": {
+    "en": "District Court",
+    "hi": null,
+    "mr": "जिल्हा न्यायालय"
+   },
+   "aliases": [
+    "Civil Court",
+    "District Court Pune"
+   ],
+   "lat": null,
+   "lng": null,
+   "status": "open",
+   "access": {
+    "lift": "unknown",
+    "ramp": "unknown",
+    "escalator": "unknown"
+   },
+   "gates": [],
+   "platforms": [],
+   "source": "https://punemetrorail.org/ (journey planner station list, retrieved 2026-12-04); opening status from news/Wikipedia",
+   "verified": true
+  },
+  {
+   "id": "L1_KASBA_PETH",
+   "code": null,
+   "lines": [
+    "L1"
+   ],
+   "name": {
+    "en": "Kasba Peth",
+    "hi": null,
+    "mr": "कसबा पेठ"
+   },
+   "aliases": [
+    "Budhwar Peth"
+   ],
+   "lat": null,
+   "lng": null,
+   "status": "open",
+   "access": {
+    "lift": "unknown",
+    "ramp": "unknown",
+    "escalator": "unknown"
+   },
+   "gates": [],
+   "platforms": [],
+   "source": "https://punemetrorail.org/ (journey planner station list, retrieved 2026-12-04); opening status from news/Wikipedia",
+   "verified": true
+  },
+  {
+   "id": "L1_MAHATMA_PHULE_MANDAI",
+   "code": null,
+   "lines": [
+    "L1"
+   ],
+   "name": {
+    "en": "Mahatma Phule Mandai",
+    "hi": null,
+    "mr": "महात्मा फुले मंडई"
+   },
+   "aliases": [
+    "Mandai"
+   ],
+   "lat": null,
+   "lng": null,
+   "status": "open",
+   "access": {
+    "lift": "unknown",
+    "ramp": "unknown",
+    "escalator": "unknown"
+   },
+   "gates": [],
+   "platforms": [],
+   "source": "https://punemetrorail.org/ (journey planner station list, retrieved 2026-12-04); opening status from news/Wikipedia",
+   "verified": true
+  },
+  {
+   "id": "L1_SWARGATE",
+   "code": null,
+   "lines": [
+    "L1"
+   ],
+   "name": {
+    "en": "Swargate",
+    "hi": null,
+    "mr": "स्वारगेट"
+   },
+   "aliases": [],
+   "lat": null,
+   "lng": null,
+   "status": "open",
+   "access": {
+    "lift": "unknown",
+    "ramp": "unknown",
+    "escalator": "unknown"
+   },
+   "gates": [],
+   "platforms": [],
+   "source": "https://punemetrorail.org/ (journey planner station list, retrieved 2026-12-04); opening status from news/Wikipedia",
+   "verified": true
+  },
+  {
+   "id": "L2_VANAZ",
+   "code": null,
+   "lines": [
+    "L2"
+   ],
+   "name": {
+    "en": "Vanaz",
+    "hi": null,
+    "mr": "वनाझ"
+   },
+   "aliases": [],
+   "lat": null,
+   "lng": null,
+   "status": "open",
+   "access": {
+    "lift": "unknown",
+    "ramp": "unknown",
+    "escalator": "unknown"
+   },
+   "gates": [],
+   "platforms": [],
+   "source": "https://punemetrorail.org/ (journey planner station list, retrieved 2026-12-04); opening status from news/Wikipedia",
+   "verified": true
+  },
+  {
+   "id": "L2_ANAND_NAGAR",
+   "code": null,
+   "lines": [
+    "L2"
+   ],
+   "name": {
+    "en": "Anand Nagar",
+    "hi": null,
+    "mr": "आनंद नगर"
+   },
+   "aliases": [],
+   "lat": null,
+   "lng": null,
+   "status": "open",
+   "access": {
+    "lift": "unknown",
+    "ramp": "unknown",
+    "escalator": "unknown"
+   },
+   "gates": [],
+   "platforms": [],
+   "source": "https://punemetrorail.org/ (journey planner station list, retrieved 2026-12-04); opening status from news/Wikipedia",
+   "verified": true
+  },
+  {
+   "id": "L2_PAUD_PHATA",
+   "code": null,
+   "lines": [
+    "L2"
+   ],
+   "name": {
+    "en": "Paud Phata",
+    "hi": null,
+    "mr": "पौड फाटा"
+   },
+   "aliases": [
+    "Ideal Colony"
+   ],
+   "lat": null,
+   "lng": null,
+   "status": "open",
+   "access": {
+    "lift": "unknown",
+    "ramp": "unknown",
+    "escalator": "unknown"
+   },
+   "gates": [],
+   "platforms": [],
+   "source": "https://punemetrorail.org/ (journey planner station list, retrieved 2026-12-04); opening status from news/Wikipedia",
+   "verified": true
+  },
+  {
+   "id": "L2_SNDT_COLLEGE",
+   "code": null,
+   "lines": [
+    "L2"
+   ],
+   "name": {
+    "en": "SNDT College",
+    "hi": null,
+    "mr": "एसएनडीटी कॉलेज"
+   },
+   "aliases": [
+    "S.N.D.T. College",
+    "Nal Stop"
+   ],
+   "lat": null,
+   "lng": null,
+   "status": "open",
+   "access": {
+    "lift": "unknown",
+    "ramp": "unknown",
+    "escalator": "unknown"
+   },
+   "gates": [],
+   "platforms": [],
+   "source": "https://punemetrorail.org/ (journey planner station list, retrieved 2026-12-04); opening status from news/Wikipedia",
+   "verified": true
+  },
+  {
+   "id": "L2_GARWARE_COLLEGE",
+   "code": null,
+   "lines": [
+    "L2"
+   ],
+   "name": {
+    "en": "Garware College",
+    "hi": null,
+    "mr": "गरवारे महाविद्यालय"
+   },
+   "aliases": [],
+   "lat": null,
+   "lng": null,
+   "status": "open",
+   "access": {
+    "lift": "unknown",
+    "ramp": "unknown",
+    "escalator": "unknown"
+   },
+   "gates": [],
+   "platforms": [],
+   "source": "https://punemetrorail.org/ (journey planner station list, retrieved 2026-12-04); opening status from news/Wikipedia",
+   "verified": true
+  },
+  {
+   "id": "L2_DECCAN_GYMKHANA",
+   "code": null,
+   "lines": [
+    "L2"
+   ],
+   "name": {
+    "en": "Deccan Gymkhana",
+    "hi": null,
+    "mr": "डेक्कन जिमखाना"
+   },
+   "aliases": [
+    "Deccan"
+   ],
+   "lat": null,
+   "lng": null,
+   "status": "open",
+   "access": {
+    "lift": "unknown",
+    "ramp": "unknown",
+    "escalator": "unknown"
+   },
+   "gates": [],
+   "platforms": [],
+   "source": "https://punemetrorail.org/ (journey planner station list, retrieved 2026-12-04); opening status from news/Wikipedia",
+   "verified": true
+  },
+  {
+   "id": "L2_SAMBHAJI_UDYAN",
+   "code": null,
+   "lines": [
+    "L2"
+   ],
+   "name": {
+    "en": "Chhatrapati Sambhaji Udyan",
+    "hi": null,
+    "mr": "छत्रपती संभाजी उद्यान"
+   },
+   "aliases": [
+    "Sambhaji Park"
+   ],
+   "lat": null,
+   "lng": null,
+   "status": "open",
+   "access": {
+    "lift": "unknown",
+    "ramp": "unknown",
+    "escalator": "unknown"
+   },
+   "gates": [],
+   "platforms": [],
+   "source": "https://punemetrorail.org/ (journey planner station list, retrieved 2026-12-04); opening status from news/Wikipedia",
+   "verified": true
+  },
+  {
+   "id": "L2_PMC",
+   "code": null,
+   "lines": [
+    "L2"
+   ],
+   "name": {
+    "en": "PMC",
+    "hi": null,
+    "mr": "पुणे महानगरपालिका"
+   },
+   "aliases": [
+    "Pune Municipal Corporation"
+   ],
+   "lat": null,
+   "lng": null,
+   "status": "open",
+   "access": {
+    "lift": "unknown",
+    "ramp": "unknown",
+    "escalator": "unknown"
+   },
+   "gates": [],
+   "platforms": [],
+   "source": "https://punemetrorail.org/ (journey planner station list, retrieved 2026-12-04); opening status from news/Wikipedia",
+   "verified": true
+  },
+  {
+   "id": "L2_RTO_PUNE",
+   "code": null,
+   "lines": [
+    "L2"
+   ],
+   "name": {
+    "en": "RTO Pune",
+    "hi": null,
+    "mr": "आर.टी.ओ. पुणे"
+   },
+   "aliases": [
+    "R.T.O Pune"
+   ],
+   "lat": null,
+   "lng": null,
+   "status": "open",
+   "access": {
+    "lift": "unknown",
+    "ramp": "unknown",
+    "escalator": "unknown"
+   },
+   "gates": [],
+   "platforms": [],
+   "source": "https://punemetrorail.org/ (journey planner station list, retrieved 2026-12-04); opening status from news/Wikipedia",
+   "verified": true
+  },
+  {
+   "id": "L2_PUNE_RAILWAY_STATION",
+   "code": null,
+   "lines": [
+    "L2"
+   ],
+   "name": {
+    "en": "Pune Railway Station",
+    "hi": null,
+    "mr": "पुणे रेल्वे स्थानक"
+   },
+   "aliases": [
+    "Pune Junction"
+   ],
+   "lat": null,
+   "lng": null,
+   "status": "open",
+   "access": {
+    "lift": "unknown",
+    "ramp": "unknown",
+    "escalator": "unknown"
+   },
+   "gates": [],
+   "platforms": [],
+   "source": "https://punemetrorail.org/ (journey planner station list, retrieved 2026-12-04); opening status from news/Wikipedia",
+   "verified": true
+  },
+  {
+   "id": "L2_RUBY_HALL_CLINIC",
+   "code": null,
+   "lines": [
+    "L2"
+   ],
+   "name": {
+    "en": "Ruby Hall Clinic",
+    "hi": null,
+    "mr": "रुबी हॉल क्लिनिक"
+   },
+   "aliases": [],
+   "lat": null,
+   "lng": null,
+   "status": "open",
+   "access": {
+    "lift": "unknown",
+    "ramp": "unknown",
+    "escalator": "unknown"
+   },
+   "gates": [],
+   "platforms": [],
+   "source": "https://punemetrorail.org/ (journey planner station list, retrieved 2026-12-04); opening status from news/Wikipedia",
+   "verified": true
+  },
+  {
+   "id": "L2_BUND_GARDEN",
+   "code": null,
+   "lines": [
+    "L2"
+   ],
+   "name": {
+    "en": "Bund Garden",
+    "hi": null,
+    "mr": "बंड गार्डन"
+   },
+   "aliases": [],
+   "lat": null,
+   "lng": null,
+   "status": "open",
+   "access": {
+    "lift": "unknown",
+    "ramp": "unknown",
+    "escalator": "unknown"
+   },
+   "gates": [],
+   "platforms": [],
+   "source": "https://punemetrorail.org/ (journey planner station list, retrieved 2026-12-04); opening status from news/Wikipedia",
+   "verified": true
+  },
+  {
+   "id": "L2_YERWADA",
+   "code": null,
+   "lines": [
+    "L2"
+   ],
+   "name": {
+    "en": "Yerwada",
+    "hi": null,
+    "mr": "येरवडा"
+   },
+   "aliases": [
+    "Yerawada"
+   ],
+   "lat": null,
+   "lng": null,
+   "status": "open",
+   "access": {
+    "lift": "unknown",
+    "ramp": "unknown",
+    "escalator": "unknown"
+   },
+   "gates": [],
+   "platforms": [],
+   "source": "https://punemetrorail.org/ (journey planner station list, retrieved 2026-12-04); opening status from news/Wikipedia",
+   "verified": true
+  },
+  {
+   "id": "L2_KALYANI_NAGAR",
+   "code": null,
+   "lines": [
+    "L2"
+   ],
+   "name": {
+    "en": "Kalyani Nagar",
+    "hi": null,
+    "mr": "कल्याणी नगर"
+   },
+   "aliases": [],
+   "lat": null,
+   "lng": null,
+   "status": "open",
+   "access": {
+    "lift": "unknown",
+    "ramp": "unknown",
+    "escalator": "unknown"
+   },
+   "gates": [],
+   "platforms": [],
+   "source": "https://punemetrorail.org/ (journey planner station list, retrieved 2026-12-04); opening status from news/Wikipedia",
+   "verified": true
+  },
+  {
+   "id": "L2_RAMWADI",
+   "code": null,
+   "lines": [
+    "L2"
+   ],
+   "name": {
+    "en": "Ramwadi",
+    "hi": null,
+    "mr": "रामवाडी"
+   },
+   "aliases": [],
+   "lat": null,
+   "lng": null,
+   "status": "open",
+   "access": {
+    "lift": "unknown",
+    "ramp": "unknown",
+    "escalator": "unknown"
+   },
+   "gates": [],
+   "platforms": [],
+   "source": "https://punemetrorail.org/ (journey planner station list, retrieved 2026-12-04); opening status from news/Wikipedia",
+   "verified": true
+  },
+  {
+   "id": "L3_MAAN",
+   "code": "PMR 1",
+   "lines": [
+    "L3"
+   ],
+   "name": {
+    "en": "Maan",
+    "hi": null,
+    "mr": "माण"
+   },
+   "aliases": [
+    "Megapolis Circle"
+   ],
+   "lat": null,
+   "lng": null,
+   "status": "open",
+   "access": {
+    "lift": "yes",
+    "ramp": "unknown",
+    "escalator": "yes"
+   },
+   "gates": [
+    {
+     "id": "G1",
+     "label": "TCS, Megapolis"
+    },
+    {
+     "id": "G2",
+     "label": "Eon Homes, Tech Mahindra"
+    },
+    {
+     "id": "G3",
+     "label": "Gate 03: Coming Soon"
+    }
+   ],
+   "platforms": [
+    {
+     "id": "P1",
+     "label": "Platform 1 — Civil Court (Down Line)",
+     "towardsStationId": "L3_DISTRICT_COURT"
+    },
+    {
+     "id": "P2",
+     "label": "Platform 2 — Maan Depot (Up Line)",
+     "towardsStationId": "L3_MAAN"
+    }
+   ],
+   "source": "https://punerimetro.in/route/station/pmr-1 (official; retrieved 2026-12-04); opening status from news/Wikipedia",
+   "verified": true
+  },
+  {
+   "id": "L3_MAAN_MIDC_CIRCLE_PHASE_II",
+   "code": "PMR 2",
+   "lines": [
+    "L3"
+   ],
+   "name": {
+    "en": "Maan - MIDC Circle, Phase II",
+    "hi": null,
+    "mr": "माण - एमआयडीसी सर्कल फेज-२"
+   },
+   "aliases": [],
+   "lat": null,
+   "lng": null,
+   "status": "open",
+   "access": {
+    "lift": "yes",
+    "ramp": "unknown",
+    "escalator": "yes"
+   },
+   "gates": [
+    {
+     "id": "G1",
+     "label": "Embassy Quadron"
+    },
+    {
+     "id": "G2",
+     "label": "Maan Depot"
+    }
+   ],
+   "platforms": [
+    {
+     "id": "P1",
+     "label": "Platform 1 — Civil Court (Down Line)",
+     "towardsStationId": "L3_DISTRICT_COURT"
+    },
+    {
+     "id": "P2",
+     "label": "Platform 2 — Maan Depot (Up Line)",
+     "towardsStationId": "L3_MAAN"
+    }
+   ],
+   "source": "https://punerimetro.in/route/station/pmr-2 (official; retrieved 2026-12-04); opening status from news/Wikipedia",
+   "verified": true
+  },
+  {
+   "id": "L3_MAAN_BUS_DEPOT",
+   "code": "PMR 3",
+   "lines": [
+    "L3"
+   ],
+   "name": {
+    "en": "Maan Bus Depot",
+    "hi": null,
+    "mr": "माण बस डेपो"
+   },
+   "aliases": [],
+   "lat": null,
+   "lng": null,
+   "status": "open",
+   "access": {
+    "lift": "yes",
+    "ramp": "unknown",
+    "escalator": "yes"
+   },
+   "gates": [
+    {
+     "id": "G1",
+     "label": "Dohler"
+    },
+    {
+     "id": "G2",
+     "label": "Abhay Bio CNG Pvt Ltd, SWM Plant"
+    }
+   ],
+   "platforms": [
+    {
+     "id": "P1",
+     "label": "Platform 1 — Civil Court (Down Line)",
+     "towardsStationId": "L3_DISTRICT_COURT"
+    },
+    {
+     "id": "P2",
+     "label": "Platform 2 — Maan Depot (Up Line)",
+     "towardsStationId": "L3_MAAN"
+    }
+   ],
+   "source": "https://punerimetro.in/route/station/pmr-3 (official; retrieved 2026-12-04); opening status from news/Wikipedia",
+   "verified": true
+  },
+  {
+   "id": "L3_HINJAWADI_PHASE_II_CIRCLE_II",
+   "code": "PMR 4",
+   "lines": [
+    "L3"
+   ],
+   "name": {
+    "en": "Hinjawadi Phase II - Circle II",
+    "hi": null,
+    "mr": "हिंजवडी फेज-२ सर्कल-२"
+   },
+   "aliases": [],
+   "lat": null,
+   "lng": null,
+   "status": "open",
+   "access": {
+    "lift": "yes",
+    "ramp": "unknown",
+    "escalator": "yes"
+   },
+   "gates": [
+    {
+     "id": "G1",
+     "label": "Infosys"
+    },
+    {
+     "id": "G2",
+     "label": "TCG International Biotech Park"
+    }
+   ],
+   "platforms": [
+    {
+     "id": "P1",
+     "label": "Platform 1 — Civil Court (Down Line)",
+     "towardsStationId": "L3_DISTRICT_COURT"
+    },
+    {
+     "id": "P2",
+     "label": "Platform 2 — Maan Depot (Up Line)",
+     "towardsStationId": "L3_MAAN"
+    }
+   ],
+   "source": "https://punerimetro.in/route/station/pmr-4 (official; retrieved 2026-12-04); opening status from news/Wikipedia",
+   "verified": true
+  },
+  {
+   "id": "L3_HINJAWADI_PHASE_II_CIRCLE_I",
+   "code": "PMR 5",
+   "lines": [
+    "L3"
+   ],
+   "name": {
+    "en": "Hinjawadi Phase II - Circle I",
+    "hi": null,
+    "mr": "हिंजवडी फेज-२ सर्कल-१"
+   },
+   "aliases": [],
+   "lat": null,
+   "lng": null,
+   "status": "open",
+   "access": {
+    "lift": "yes",
+    "ramp": "unknown",
+    "escalator": "yes"
+   },
+   "gates": [
+    {
+     "id": "G1",
+     "label": "Wipro, Infosys"
+    },
+    {
+     "id": "G2",
+     "label": "Ibys Hotel"
+    }
+   ],
+   "platforms": [
+    {
+     "id": "P1",
+     "label": "Platform 1 — Civil Court (Down Line)",
+     "towardsStationId": "L3_DISTRICT_COURT"
+    },
+    {
+     "id": "P2",
+     "label": "Platform 2 — Maan Depot (Up Line)",
+     "towardsStationId": "L3_MAAN"
+    }
+   ],
+   "source": "https://punerimetro.in/route/station/pmr-5 (official; retrieved 2026-12-04); opening status from news/Wikipedia",
+   "verified": true
+  },
+  {
+   "id": "L3_PADMABHUSHAN_CHOWK",
+   "code": "PMR 6",
+   "lines": [
+    "L3"
+   ],
+   "name": {
+    "en": "Padmabhushan Chowk",
+    "hi": null,
+    "mr": "पद्मभूषण चौक"
+   },
+   "aliases": [],
+   "lat": null,
+   "lng": null,
+   "status": "open",
+   "access": {
+    "lift": "yes",
+    "ramp": "unknown",
+    "escalator": "yes"
+   },
+   "gates": [
+    {
+     "id": "G1",
+     "label": "Chroma / Terminal 1"
+    },
+    {
+     "id": "G2",
+     "label": "Atlas Copco"
+    }
+   ],
+   "platforms": [
+    {
+     "id": "P1",
+     "label": "Platform 1 — Civil Court (Down Line)",
+     "towardsStationId": "L3_DISTRICT_COURT"
+    },
+    {
+     "id": "P2",
+     "label": "Platform 2 — Maan Depot (Up Line)",
+     "towardsStationId": "L3_MAAN"
+    }
+   ],
+   "source": "https://punerimetro.in/route/station/pmr-6 (official; retrieved 2026-12-04); opening status from news/Wikipedia",
+   "verified": true
+  },
+  {
+   "id": "L3_SHREE_SHIV_CHHATRAPATI_SHIVAJI_MAHARAJ_CHOWK_HINJAWADI",
+   "code": "PMR 7",
+   "lines": [
+    "L3"
+   ],
+   "name": {
+    "en": "Shree Shiv Chhatrapati Shivaji Maharaj Chowk, Hinjawadi",
+    "hi": null,
+    "mr": "श्री शिवछत्रपती शिवाजी महाराज चौक हिंजवडी"
+   },
+   "aliases": [],
+   "lat": null,
+   "lng": null,
+   "status": "open",
+   "access": {
+    "lift": "yes",
+    "ramp": "unknown",
+    "escalator": "yes"
+   },
+   "gates": [
+    {
+     "id": "G1",
+     "label": "Shivaji Chowk"
+    },
+    {
+     "id": "G2",
+     "label": "Mandi Shivaji Chowk, Birla Soft"
+    }
+   ],
+   "platforms": [
+    {
+     "id": "P1",
+     "label": "Platform 1 — Civil Court (Down Line)",
+     "towardsStationId": "L3_DISTRICT_COURT"
+    },
+    {
+     "id": "P2",
+     "label": "Platform 2 — Maan Depot (Up Line)",
+     "towardsStationId": "L3_MAAN"
+    }
+   ],
+   "source": "https://punerimetro.in/route/station/pmr-7 (official; retrieved 2026-12-04); opening status from news/Wikipedia",
+   "verified": true
+  },
+  {
+   "id": "L3_HINJAWADI_PHASE_I",
+   "code": "PMR 8",
+   "lines": [
+    "L3"
+   ],
+   "name": {
+    "en": "Hinjawadi Phase I",
+    "hi": null,
+    "mr": "हिंजवडी फेज-१"
+   },
+   "aliases": [],
+   "lat": null,
+   "lng": null,
+   "status": "open",
+   "access": {
+    "lift": "yes",
+    "ramp": "unknown",
+    "escalator": "yes"
+   },
+   "gates": [
+    {
+     "id": "G1",
+     "label": "Hotel Vevanta"
+    },
+    {
+     "id": "G2",
+     "label": "Truww Hinjawadi"
+    }
+   ],
+   "platforms": [
+    {
+     "id": "P1",
+     "label": "Platform 1 — Civil Court (Down Line)",
+     "towardsStationId": "L3_DISTRICT_COURT"
+    },
+    {
+     "id": "P2",
+     "label": "Platform 2 — Maan Depot (Up Line)",
+     "towardsStationId": "L3_MAAN"
+    }
+   ],
+   "source": "https://punerimetro.in/route/station/pmr-8 (official; retrieved 2026-12-04); opening status from news/Wikipedia",
+   "verified": true
+  },
+  {
+   "id": "L3_WAKAD_CHOWK",
+   "code": "PMR 9",
+   "lines": [
+    "L3"
+   ],
+   "name": {
+    "en": "Wakad Chowk",
+    "hi": null,
+    "mr": "वाकड चौक"
+   },
+   "aliases": [],
+   "lat": null,
+   "lng": null,
+   "status": "open",
+   "access": {
+    "lift": "yes",
+    "ramp": "unknown",
+    "escalator": "yes"
+   },
+   "gates": [
+    {
+     "id": "G1",
+     "label": "Wakad Chowk"
+    },
+    {
+     "id": "G2",
+     "label": "Surya Hospital"
+    }
+   ],
+   "platforms": [
+    {
+     "id": "P1",
+     "label": "Platform 1 — Civil Court (Down Line)",
+     "towardsStationId": "L3_DISTRICT_COURT"
+    },
+    {
+     "id": "P2",
+     "label": "Platform 2 — Maan Depot (Up Line)",
+     "towardsStationId": "L3_MAAN"
+    }
+   ],
+   "source": "https://punerimetro.in/route/station/pmr-9 (official; retrieved 2026-12-04); opening status from news/Wikipedia",
+   "verified": true
+  },
+  {
+   "id": "L3_SHREE_SHIV_CHHATRAPATI_SPORTS_COMPLEX_MAHALUNGE",
+   "code": "PMR 10",
+   "lines": [
+    "L3"
+   ],
+   "name": {
+    "en": "Shree Shiv Chhatrapati Sports Complex, Mahalunge",
+    "hi": null,
+    "mr": "श्री शिवछत्रपती क्रीडा संकुल महाळुंगे"
+   },
+   "aliases": [
+    "Balewadi Stadium"
+   ],
+   "lat": null,
+   "lng": null,
+   "status": "open",
+   "access": {
+    "lift": "yes",
+    "ramp": "unknown",
+    "escalator": "yes"
+   },
+   "gates": [
+    {
+     "id": "G1",
+     "label": "7 Avenues"
+    },
+    {
+     "id": "G2",
+     "label": "Balewadi Stadium"
+    }
+   ],
+   "platforms": [
+    {
+     "id": "P1",
+     "label": "Platform 1 — Civil Court (Down Line)",
+     "towardsStationId": "L3_DISTRICT_COURT"
+    },
+    {
+     "id": "P2",
+     "label": "Platform 2 — Maan Depot (Up Line)",
+     "towardsStationId": "L3_MAAN"
+    }
+   ],
+   "source": "https://punerimetro.in/route/station/pmr-10 (official; retrieved 2026-12-04); opening status from news/Wikipedia",
+   "verified": true
+  },
+  {
+   "id": "L3_MITCON_BALEWADI",
+   "code": "PMR 11",
+   "lines": [
+    "L3"
+   ],
+   "name": {
+    "en": "Mitcon Balewadi",
+    "hi": null,
+    "mr": "मिटकॉन बालेवाडी"
+   },
+   "aliases": [],
+   "lat": null,
+   "lng": null,
+   "status": "open",
+   "access": {
+    "lift": "yes",
+    "ramp": "unknown",
+    "escalator": "yes"
+   },
+   "gates": [
+    {
+     "id": "G1",
+     "label": "Amartech Park, MIS School"
+    },
+    {
+     "id": "G2",
+     "label": "Nic Mar"
+    }
+   ],
+   "platforms": [
+    {
+     "id": "P1",
+     "label": "Platform 1 — Civil Court (Down Line)",
+     "towardsStationId": "L3_DISTRICT_COURT"
+    },
+    {
+     "id": "P2",
+     "label": "Platform 2 — Maan Depot (Up Line)",
+     "towardsStationId": "L3_MAAN"
+    }
+   ],
+   "source": "https://punerimetro.in/route/station/pmr-11 (official; retrieved 2026-12-04); opening status from news/Wikipedia",
+   "verified": true
+  },
+  {
+   "id": "L3_R_K_LAXMAN_MUSEUM_BALEWADI",
+   "code": "PMR 12",
+   "lines": [
+    "L3"
+   ],
+   "name": {
+    "en": "R K Laxman Museum Balewadi",
+    "hi": null,
+    "mr": "आर.के. लक्ष्मण संग्रहालय बालेवाडी"
+   },
+   "aliases": [],
+   "lat": null,
+   "lng": null,
+   "status": "open",
+   "access": {
+    "lift": "yes",
+    "ramp": "unknown",
+    "escalator": "yes"
+   },
+   "gates": [
+    {
+     "id": "G1",
+     "label": "Ridhi Sidhi Society, Smart Works"
+    },
+    {
+     "id": "G2",
+     "label": "RK Laxman Museum"
+    }
+   ],
+   "platforms": [
+    {
+     "id": "P1",
+     "label": "Platform 1 — Civil Court (Down Line)",
+     "towardsStationId": "L3_DISTRICT_COURT"
+    },
+    {
+     "id": "P2",
+     "label": "Platform 2 — Maan Depot (Up Line)",
+     "towardsStationId": "L3_MAAN"
+    }
+   ],
+   "source": "https://punerimetro.in/route/station/pmr-12 (official; retrieved 2026-12-04); opening status from news/Wikipedia",
+   "verified": true
+  },
+  {
+   "id": "L3_BALEWADI_HIGH_STREET",
+   "code": "PMR 13",
+   "lines": [
+    "L3"
+   ],
+   "name": {
+    "en": "Balewadi High Street",
+    "hi": null,
+    "mr": "बालेवाडी हायस्ट्रीट"
+   },
+   "aliases": [
+    "Laxmi Nagar"
+   ],
+   "lat": null,
+   "lng": null,
+   "status": "open",
+   "access": {
+    "lift": "yes",
+    "ramp": "unknown",
+    "escalator": "yes"
+   },
+   "gates": [
+    {
+     "id": "G1",
+     "label": "CRIF High Mark Information Services"
+    },
+    {
+     "id": "G2",
+     "label": "Rabindranath Tagore School of Excellence"
+    }
+   ],
+   "platforms": [
+    {
+     "id": "P1",
+     "label": "Platform 1 — Civil Court (Down Line)",
+     "towardsStationId": "L3_DISTRICT_COURT"
+    },
+    {
+     "id": "P2",
+     "label": "Platform 2 — Maan Depot (Up Line)",
+     "towardsStationId": "L3_MAAN"
+    }
+   ],
+   "source": "https://punerimetro.in/route/station/pmr-13 (official; retrieved 2026-12-04); opening status from news/Wikipedia",
+   "verified": true
+  },
+  {
+   "id": "L3_BALEWADI_PHATA",
+   "code": "PMR 14",
+   "lines": [
+    "L3"
+   ],
+   "name": {
+    "en": "Balewadi Phata",
+    "hi": null,
+    "mr": "बालेवाडी फाटा"
+   },
+   "aliases": [],
+   "lat": null,
+   "lng": null,
+   "status": "open",
+   "access": {
+    "lift": "yes",
+    "ramp": "unknown",
+    "escalator": "yes"
+   },
+   "gates": [
+    {
+     "id": "G1",
+     "label": "Global Manpower Consultancy Services"
+    },
+    {
+     "id": "G2",
+     "label": "Panchshil Business Park"
+    }
+   ],
+   "platforms": [
+    {
+     "id": "P1",
+     "label": "Platform 1 — Civil Court (Down Line)",
+     "towardsStationId": "L3_DISTRICT_COURT"
+    },
+    {
+     "id": "P2",
+     "label": "Platform 2 — Maan Depot (Up Line)",
+     "towardsStationId": "L3_MAAN"
+    }
+   ],
+   "source": "https://punerimetro.in/route/station/pmr-14 (official; retrieved 2026-12-04); opening status from news/Wikipedia",
+   "verified": true
+  },
+  {
+   "id": "L3_BANER_GAON",
+   "code": "PMR 15",
+   "lines": [
+    "L3"
+   ],
+   "name": {
+    "en": "Baner Gaon",
+    "hi": null,
+    "mr": "बाणेर गाव"
+   },
+   "aliases": [],
+   "lat": null,
+   "lng": null,
+   "status": "closed",
+   "access": {
+    "lift": "yes",
+    "ramp": "unknown",
+    "escalator": "yes"
+   },
+   "gates": [
+    {
+     "id": "G1",
+     "label": "Central Bank of India"
+    },
+    {
+     "id": "G2",
+     "label": "ALLEN Career Institute, Aundh Campus"
+    }
+   ],
+   "platforms": [
+    {
+     "id": "P1",
+     "label": "Platform 1 — Civil Court (Down Line)",
+     "towardsStationId": "L3_DISTRICT_COURT"
+    },
+    {
+     "id": "P2",
+     "label": "Platform 2 — Maan Depot (Up Line)",
+     "towardsStationId": "L3_MAAN"
+    }
+   ],
+   "source": "https://punerimetro.in/route/station/pmr-15 (official; retrieved 2026-12-04); opening status from news/Wikipedia",
+   "verified": true
+  },
+  {
+   "id": "L3_BANER_PASHAN_LINK_ROAD",
+   "code": "PMR 16",
+   "lines": [
+    "L3"
+   ],
+   "name": {
+    "en": "Baner Pashan Link Road",
+    "hi": null,
+    "mr": "बाणेर पाषाण जोडरस्ता"
+   },
+   "aliases": [],
+   "lat": null,
+   "lng": null,
+   "status": "closed",
+   "access": {
+    "lift": "yes",
+    "ramp": "unknown",
+    "escalator": "yes"
+   },
+   "gates": [
+    {
+     "id": "G1",
+     "label": "Canara Bank, General Branch"
+    },
+    {
+     "id": "G2",
+     "label": "Dhanwantari Hospital"
+    }
+   ],
+   "platforms": [
+    {
+     "id": "P1",
+     "label": "Platform 1 — Civil Court (Down Line)",
+     "towardsStationId": "L3_DISTRICT_COURT"
+    },
+    {
+     "id": "P2",
+     "label": "Platform 2 — Maan Depot (Up Line)",
+     "towardsStationId": "L3_MAAN"
+    }
+   ],
+   "source": "https://punerimetro.in/route/station/pmr-16 (official; retrieved 2026-12-04); opening status from news/Wikipedia",
+   "verified": true
+  },
+  {
+   "id": "L3_AUNDH",
+   "code": "PMR 17",
+   "lines": [
+    "L3"
+   ],
+   "name": {
+    "en": "Aundh",
+    "hi": null,
+    "mr": "औंध"
+   },
+   "aliases": [],
+   "lat": null,
+   "lng": null,
+   "status": "open",
+   "access": {
+    "lift": "yes",
+    "ramp": "unknown",
+    "escalator": "yes"
+   },
+   "gates": [
+    {
+     "id": "G1",
+     "label": "eleRide Mobility Solutions Pvt"
+    },
+    {
+     "id": "G2",
+     "label": "Accenture PDC7"
+    }
+   ],
+   "platforms": [
+    {
+     "id": "P1",
+     "label": "Platform 1 — Civil Court (Down Line)",
+     "towardsStationId": "L3_DISTRICT_COURT"
+    },
+    {
+     "id": "P2",
+     "label": "Platform 2 — Maan Depot (Up Line)",
+     "towardsStationId": "L3_MAAN"
+    }
+   ],
+   "source": "https://punerimetro.in/route/station/pmr-17 (official; retrieved 2026-12-04); opening status from news/Wikipedia",
+   "verified": true
+  },
+  {
+   "id": "L3_SAKAL_NAGAR",
+   "code": "PMR 18",
+   "lines": [
+    "L3"
+   ],
+   "name": {
+    "en": "Sakal Nagar",
+    "hi": null,
+    "mr": "सकाळ नगर"
+   },
+   "aliases": [],
+   "lat": null,
+   "lng": null,
+   "status": "open",
+   "access": {
+    "lift": "yes",
+    "ramp": "unknown",
+    "escalator": "yes"
+   },
+   "gates": [
+    {
+     "id": "G1",
+     "label": "Indian Agriculture Research Institute"
+    },
+    {
+     "id": "G2",
+     "label": "IISER Chemistry Department"
+    }
+   ],
+   "platforms": [
+    {
+     "id": "P1",
+     "label": "Platform 1 — Civil Court (Down Line)",
+     "towardsStationId": "L3_DISTRICT_COURT"
+    },
+    {
+     "id": "P2",
+     "label": "Platform 2 — Maan Depot (Up Line)",
+     "towardsStationId": "L3_MAAN"
+    }
+   ],
+   "source": "https://punerimetro.in/route/station/pmr-18 (official; retrieved 2026-12-04); opening status from news/Wikipedia",
+   "verified": true
+  },
+  {
+   "id": "L3_SAVITRIBAI_PHULE_PUNE_UNIVERSITY",
+   "code": "PMR 19",
+   "lines": [
+    "L3"
+   ],
+   "name": {
+    "en": "Savitribai Phule Pune University",
+    "hi": null,
+    "mr": "सावित्रीबाई फुले पुणे विद्यापीठ"
+   },
+   "aliases": [
+    "SPPU",
+    "Pune University",
+    "University Circle"
+   ],
+   "lat": null,
+   "lng": null,
+   "status": "open",
+   "access": {
+    "lift": "yes",
+    "ramp": "unknown",
+    "escalator": "yes"
+   },
+   "gates": [
+    {
+     "id": "G1",
+     "label": "The Children's Clinic and Vaccination Centre"
+    },
+    {
+     "id": "G2",
+     "label": "Police Headquarters"
+    }
+   ],
+   "platforms": [
+    {
+     "id": "P1",
+     "label": "Platform 1 — Civil Court (Down Line)",
+     "towardsStationId": "L3_DISTRICT_COURT"
+    },
+    {
+     "id": "P2",
+     "label": "Platform 2 — Maan Depot (Up Line)",
+     "towardsStationId": "L3_MAAN"
+    }
+   ],
+   "source": "https://punerimetro.in/route/station/pmr-19 (official; retrieved 2026-12-04); opening status from news/Wikipedia",
+   "verified": true
+  },
+  {
+   "id": "L3_BHOSALE_NAGAR",
+   "code": "PMR 20",
+   "lines": [
+    "L3"
+   ],
+   "name": {
+    "en": "Bhosale Nagar",
+    "hi": null,
+    "mr": "भोसले नगर - आरबीआय"
+   },
+   "aliases": [
+    "Bhosale Nagar - RBI",
+    "Reserve Bank of India"
+   ],
+   "lat": null,
+   "lng": null,
+   "status": "closed",
+   "access": {
+    "lift": "yes",
+    "ramp": "unknown",
+    "escalator": "yes"
+   },
+   "gates": [
+    {
+     "id": "G1",
+     "label": "Regional Forensic Science Laboratory"
+    },
+    {
+     "id": "G2",
+     "label": "Modern College of Arts, Science and Commerce"
+    }
+   ],
+   "platforms": [
+    {
+     "id": "P1",
+     "label": "Platform 1 — Civil Court (Down Line)",
+     "towardsStationId": "L3_DISTRICT_COURT"
+    },
+    {
+     "id": "P2",
+     "label": "Platform 2 — Maan Depot (Up Line)",
+     "towardsStationId": "L3_MAAN"
+    }
+   ],
+   "source": "https://punerimetro.in/route/station/pmr-20 (official; retrieved 2026-12-04); opening status from news/Wikipedia",
+   "verified": true
+  },
+  {
+   "id": "L3_AGRICULTURE_COLLEGE",
+   "code": "PMR 21",
+   "lines": [
+    "L3"
+   ],
+   "name": {
+    "en": "Agriculture College",
+    "hi": null,
+    "mr": "कृषी महाविद्यालय"
+   },
+   "aliases": [],
+   "lat": null,
+   "lng": null,
+   "status": "open",
+   "access": {
+    "lift": "yes",
+    "ramp": "unknown",
+    "escalator": "yes"
+   },
+   "gates": [
+    {
+     "id": "G1",
+     "label": "Reserve Bank of India College of Agricultural Banking"
+    },
+    {
+     "id": "G2",
+     "label": "Symbiosis Centre for Distance Learning (SCDL)"
+    }
+   ],
+   "platforms": [
+    {
+     "id": "P1",
+     "label": "Platform 1 — Civil Court (Down Line)",
+     "towardsStationId": "L3_DISTRICT_COURT"
+    },
+    {
+     "id": "P2",
+     "label": "Platform 2 — Maan Depot (Up Line)",
+     "towardsStationId": "L3_MAAN"
+    }
+   ],
+   "source": "https://punerimetro.in/route/station/pmr-21 (official; retrieved 2026-12-04); opening status from news/Wikipedia",
+   "verified": true
+  },
+  {
+   "id": "L3_SHIVAJI_NAGAR",
+   "code": "PMR 22",
+   "lines": [
+    "L3"
+   ],
+   "name": {
+    "en": "Shivaji Nagar",
+    "hi": null,
+    "mr": "शिवाजी नगर"
+   },
+   "aliases": [
+    "Simla Chowk",
+    "Shivajinagar",
+    "Mahabaleshwar Chowk"
+   ],
+   "lat": null,
+   "lng": null,
+   "status": "closed",
+   "access": {
+    "lift": "yes",
+    "ramp": "unknown",
+    "escalator": "yes"
+   },
+   "gates": [
+    {
+     "id": "G1",
+     "label": "All India Radio, Pune"
+    },
+    {
+     "id": "G2",
+     "label": "Shivajinagar Police Chowky"
+    }
+   ],
+   "platforms": [
+    {
+     "id": "P1",
+     "label": "Platform 1 — Civil Court (Down Line)",
+     "towardsStationId": "L3_DISTRICT_COURT"
+    },
+    {
+     "id": "P2",
+     "label": "Platform 2 — Maan Depot (Up Line)",
+     "towardsStationId": "L3_MAAN"
+    }
+   ],
+   "source": "https://punerimetro.in/route/station/pmr-22 (official; retrieved 2026-12-04); opening status from news/Wikipedia",
+   "verified": true
+  },
+  {
+   "id": "L3_DISTRICT_COURT",
+   "code": "PMR 23",
+   "lines": [
+    "L3"
+   ],
+   "name": {
+    "en": "District Court",
+    "hi": null,
+    "mr": "जिल्हा न्यायालय"
+   },
+   "aliases": [
+    "Civil Court",
+    "District Court"
+   ],
+   "lat": null,
+   "lng": null,
+   "status": "open",
+   "access": {
+    "lift": "yes",
+    "ramp": "unknown",
+    "escalator": "yes"
+   },
+   "gates": [
+    {
+     "id": "G1",
+     "label": "District Court"
+    },
+    {
+     "id": "G2",
+     "label": "MahaMetro Head Office"
+    }
+   ],
+   "platforms": [
+    {
+     "id": "P1",
+     "label": "Platform 1 — Civil Court (Down Line)",
+     "towardsStationId": "L3_DISTRICT_COURT"
+    },
+    {
+     "id": "P2",
+     "label": "Platform 2 — Maan Depot (Up Line)",
+     "towardsStationId": "L3_MAAN"
+    }
+   ],
+   "source": "https://punerimetro.in/route/station/pmr-23 (official; retrieved 2026-12-04); opening status from news/Wikipedia",
+   "verified": true
+  }
+ ],
+ "lines": [
+  {
+   "id": "L1",
+   "name": "Purple Line",
+   "colorName": "Purple",
+   "operator": "MAHA_METRO",
+   "terminals": {
+    "forward": "L1_SWARGATE",
+    "backward": "L1_PCMC"
+   }
+  },
+  {
+   "id": "L2",
+   "name": "Aqua Line",
+   "colorName": "Aqua",
+   "operator": "MAHA_METRO",
+   "terminals": {
+    "forward": "L2_RAMWADI",
+    "backward": "L2_VANAZ"
+   }
+  },
+  {
+   "id": "L3",
+   "name": "Pink Line",
+   "colorName": "Pink",
+   "operator": "PUNERI_METRO",
+   "terminals": {
+    "forward": "L3_DISTRICT_COURT",
+    "backward": "L3_MAAN"
+   }
+  }
+ ],
+ "lineStations": [
+  {
+   "lineId": "L1",
+   "stationId": "L1_PCMC",
+   "seq": 1,
+   "chainageKm": null,
+   "minutesToNext": 2.5,
+   "approx": true
+  },
+  {
+   "lineId": "L1",
+   "stationId": "L1_SANT_TUKARAM_NAGAR",
+   "seq": 2,
+   "chainageKm": null,
+   "minutesToNext": 2.5,
+   "approx": true
+  },
+  {
+   "lineId": "L1",
+   "stationId": "L1_NASHIK_PHATA",
+   "seq": 3,
+   "chainageKm": null,
+   "minutesToNext": 2.5,
+   "approx": true
+  },
+  {
+   "lineId": "L1",
+   "stationId": "L1_KASARWADI",
+   "seq": 4,
+   "chainageKm": null,
+   "minutesToNext": 2.5,
+   "approx": true
+  },
+  {
+   "lineId": "L1",
+   "stationId": "L1_PHUGEWADI",
+   "seq": 5,
+   "chainageKm": null,
+   "minutesToNext": 2.5,
+   "approx": true
+  },
+  {
+   "lineId": "L1",
+   "stationId": "L1_DAPODI",
+   "seq": 6,
+   "chainageKm": null,
+   "minutesToNext": 2.5,
+   "approx": true
+  },
+  {
+   "lineId": "L1",
+   "stationId": "L1_BOPODI",
+   "seq": 7,
+   "chainageKm": null,
+   "minutesToNext": 2.5,
+   "approx": true
+  },
+  {
+   "lineId": "L1",
+   "stationId": "L1_KHADKI",
+   "seq": 8,
+   "chainageKm": null,
+   "minutesToNext": 2.5,
+   "approx": true
+  },
+  {
+   "lineId": "L1",
+   "stationId": "L1_RANGE_HILL",
+   "seq": 9,
+   "chainageKm": null,
+   "minutesToNext": 2.5,
+   "approx": true
+  },
+  {
+   "lineId": "L1",
+   "stationId": "L1_SHIVAJI_NAGAR",
+   "seq": 10,
+   "chainageKm": null,
+   "minutesToNext": 2.5,
+   "approx": true
+  },
+  {
+   "lineId": "L1",
+   "stationId": "MM_DISTRICT_COURT",
+   "seq": 11,
+   "chainageKm": null,
+   "minutesToNext": 2.5,
+   "approx": true
+  },
+  {
+   "lineId": "L1",
+   "stationId": "L1_KASBA_PETH",
+   "seq": 12,
+   "chainageKm": null,
+   "minutesToNext": 2.5,
+   "approx": true
+  },
+  {
+   "lineId": "L1",
+   "stationId": "L1_MAHATMA_PHULE_MANDAI",
+   "seq": 13,
+   "chainageKm": null,
+   "minutesToNext": 2.5,
+   "approx": true
+  },
+  {
+   "lineId": "L1",
+   "stationId": "L1_SWARGATE",
+   "seq": 14,
+   "chainageKm": null,
+   "minutesToNext": null,
+   "approx": true
+  },
+  {
+   "lineId": "L2",
+   "stationId": "L2_VANAZ",
+   "seq": 1,
+   "chainageKm": null,
+   "minutesToNext": 2.5,
+   "approx": true
+  },
+  {
+   "lineId": "L2",
+   "stationId": "L2_ANAND_NAGAR",
+   "seq": 2,
+   "chainageKm": null,
+   "minutesToNext": 2.5,
+   "approx": true
+  },
+  {
+   "lineId": "L2",
+   "stationId": "L2_PAUD_PHATA",
+   "seq": 3,
+   "chainageKm": null,
+   "minutesToNext": 2.5,
+   "approx": true
+  },
+  {
+   "lineId": "L2",
+   "stationId": "L2_SNDT_COLLEGE",
+   "seq": 4,
+   "chainageKm": null,
+   "minutesToNext": 2.5,
+   "approx": true
+  },
+  {
+   "lineId": "L2",
+   "stationId": "L2_GARWARE_COLLEGE",
+   "seq": 5,
+   "chainageKm": null,
+   "minutesToNext": 2.5,
+   "approx": true
+  },
+  {
+   "lineId": "L2",
+   "stationId": "L2_DECCAN_GYMKHANA",
+   "seq": 6,
+   "chainageKm": null,
+   "minutesToNext": 2.5,
+   "approx": true
+  },
+  {
+   "lineId": "L2",
+   "stationId": "L2_SAMBHAJI_UDYAN",
+   "seq": 7,
+   "chainageKm": null,
+   "minutesToNext": 2.5,
+   "approx": true
+  },
+  {
+   "lineId": "L2",
+   "stationId": "L2_PMC",
+   "seq": 8,
+   "chainageKm": null,
+   "minutesToNext": 2.5,
+   "approx": true
+  },
+  {
+   "lineId": "L2",
+   "stationId": "MM_DISTRICT_COURT",
+   "seq": 9,
+   "chainageKm": null,
+   "minutesToNext": 2.5,
+   "approx": true
+  },
+  {
+   "lineId": "L2",
+   "stationId": "L2_RTO_PUNE",
+   "seq": 10,
+   "chainageKm": null,
+   "minutesToNext": 2.5,
+   "approx": true
+  },
+  {
+   "lineId": "L2",
+   "stationId": "L2_PUNE_RAILWAY_STATION",
+   "seq": 11,
+   "chainageKm": null,
+   "minutesToNext": 2.5,
+   "approx": true
+  },
+  {
+   "lineId": "L2",
+   "stationId": "L2_RUBY_HALL_CLINIC",
+   "seq": 12,
+   "chainageKm": null,
+   "minutesToNext": 2.5,
+   "approx": true
+  },
+  {
+   "lineId": "L2",
+   "stationId": "L2_BUND_GARDEN",
+   "seq": 13,
+   "chainageKm": null,
+   "minutesToNext": 2.5,
+   "approx": true
+  },
+  {
+   "lineId": "L2",
+   "stationId": "L2_YERWADA",
+   "seq": 14,
+   "chainageKm": null,
+   "minutesToNext": 2.5,
+   "approx": true
+  },
+  {
+   "lineId": "L2",
+   "stationId": "L2_KALYANI_NAGAR",
+   "seq": 15,
+   "chainageKm": null,
+   "minutesToNext": 2.5,
+   "approx": true
+  },
+  {
+   "lineId": "L2",
+   "stationId": "L2_RAMWADI",
+   "seq": 16,
+   "chainageKm": null,
+   "minutesToNext": null,
+   "approx": true
+  },
+  {
+   "lineId": "L3",
+   "stationId": "L3_MAAN",
+   "seq": 1,
+   "chainageKm": 0.0,
+   "minutesToNext": 2.0,
+   "approx": true
+  },
+  {
+   "lineId": "L3",
+   "stationId": "L3_MAAN_MIDC_CIRCLE_PHASE_II",
+   "seq": 2,
+   "chainageKm": 1.05,
+   "minutesToNext": 2.0,
+   "approx": true
+  },
+  {
+   "lineId": "L3",
+   "stationId": "L3_MAAN_BUS_DEPOT",
+   "seq": 3,
+   "chainageKm": 2.11,
+   "minutesToNext": 2.0,
+   "approx": true
+  },
+  {
+   "lineId": "L3",
+   "stationId": "L3_HINJAWADI_PHASE_II_CIRCLE_II",
+   "seq": 4,
+   "chainageKm": 3.16,
+   "minutesToNext": 2.0,
+   "approx": true
+  },
+  {
+   "lineId": "L3",
+   "stationId": "L3_HINJAWADI_PHASE_II_CIRCLE_I",
+   "seq": 5,
+   "chainageKm": 4.22,
+   "minutesToNext": 2.0,
+   "approx": true
+  },
+  {
+   "lineId": "L3",
+   "stationId": "L3_PADMABHUSHAN_CHOWK",
+   "seq": 6,
+   "chainageKm": 5.27,
+   "minutesToNext": 2.0,
+   "approx": true
+  },
+  {
+   "lineId": "L3",
+   "stationId": "L3_SHREE_SHIV_CHHATRAPATI_SHIVAJI_MAHARAJ_CHOWK_HINJAWADI",
+   "seq": 7,
+   "chainageKm": 6.33,
+   "minutesToNext": 2.0,
+   "approx": true
+  },
+  {
+   "lineId": "L3",
+   "stationId": "L3_HINJAWADI_PHASE_I",
+   "seq": 8,
+   "chainageKm": 7.38,
+   "minutesToNext": 2.0,
+   "approx": true
+  },
+  {
+   "lineId": "L3",
+   "stationId": "L3_WAKAD_CHOWK",
+   "seq": 9,
+   "chainageKm": 8.44,
+   "minutesToNext": 2.0,
+   "approx": true
+  },
+  {
+   "lineId": "L3",
+   "stationId": "L3_SHREE_SHIV_CHHATRAPATI_SPORTS_COMPLEX_MAHALUNGE",
+   "seq": 10,
+   "chainageKm": 9.49,
+   "minutesToNext": 2.0,
+   "approx": true
+  },
+  {
+   "lineId": "L3",
+   "stationId": "L3_MITCON_BALEWADI",
+   "seq": 11,
+   "chainageKm": 10.55,
+   "minutesToNext": 2.0,
+   "approx": true
+  },
+  {
+   "lineId": "L3",
+   "stationId": "L3_R_K_LAXMAN_MUSEUM_BALEWADI",
+   "seq": 12,
+   "chainageKm": 11.6,
+   "minutesToNext": 2.0,
+   "approx": true
+  },
+  {
+   "lineId": "L3",
+   "stationId": "L3_BALEWADI_HIGH_STREET",
+   "seq": 13,
+   "chainageKm": 12.65,
+   "minutesToNext": 2.0,
+   "approx": true
+  },
+  {
+   "lineId": "L3",
+   "stationId": "L3_BALEWADI_PHATA",
+   "seq": 14,
+   "chainageKm": 13.71,
+   "minutesToNext": 2.0,
+   "approx": true
+  },
+  {
+   "lineId": "L3",
+   "stationId": "L3_BANER_GAON",
+   "seq": 15,
+   "chainageKm": 14.76,
+   "minutesToNext": 2.0,
+   "approx": true
+  },
+  {
+   "lineId": "L3",
+   "stationId": "L3_BANER_PASHAN_LINK_ROAD",
+   "seq": 16,
+   "chainageKm": 15.82,
+   "minutesToNext": 2.0,
+   "approx": true
+  },
+  {
+   "lineId": "L3",
+   "stationId": "L3_AUNDH",
+   "seq": 17,
+   "chainageKm": 16.87,
+   "minutesToNext": 2.0,
+   "approx": true
+  },
+  {
+   "lineId": "L3",
+   "stationId": "L3_SAKAL_NAGAR",
+   "seq": 18,
+   "chainageKm": 17.93,
+   "minutesToNext": 2.0,
+   "approx": true
+  },
+  {
+   "lineId": "L3",
+   "stationId": "L3_SAVITRIBAI_PHULE_PUNE_UNIVERSITY",
+   "seq": 19,
+   "chainageKm": 18.98,
+   "minutesToNext": 2.0,
+   "approx": true
+  },
+  {
+   "lineId": "L3",
+   "stationId": "L3_BHOSALE_NAGAR",
+   "seq": 20,
+   "chainageKm": 20.04,
+   "minutesToNext": 2.0,
+   "approx": true
+  },
+  {
+   "lineId": "L3",
+   "stationId": "L3_AGRICULTURE_COLLEGE",
+   "seq": 21,
+   "chainageKm": 21.09,
+   "minutesToNext": 2.0,
+   "approx": true
+  },
+  {
+   "lineId": "L3",
+   "stationId": "L3_SHIVAJI_NAGAR",
+   "seq": 22,
+   "chainageKm": 22.15,
+   "minutesToNext": 2.0,
+   "approx": true
+  },
+  {
+   "lineId": "L3",
+   "stationId": "L3_DISTRICT_COURT",
+   "seq": 23,
+   "chainageKm": 23.2,
+   "minutesToNext": null,
+   "approx": true
+  }
+ ],
+ "transfers": [
+  {
+   "a": "MM_DISTRICT_COURT",
+   "b": "L3_DISTRICT_COURT",
+   "walkM": 150,
+   "walkMin": 8,
+   "operatorChange": true,
+   "stepFree": "unknown",
+   "active": true,
+   "notes": "~150 m pedestrian bridge between Maha Metro District Court and Puneri Metro District Court (blog source; walk time is an estimate). Exit one system, enter the other; separate ticket/QR."
+  },
+  {
+   "a": "L1_SHIVAJI_NAGAR",
+   "b": "L3_SHIVAJI_NAGAR",
+   "walkM": null,
+   "walkMin": null,
+   "operatorChange": true,
+   "stepFree": "unknown",
+   "active": false,
+   "notes": "Planned Line 1 / Line 3 interchange. Inactive until the Line 3 Shivaji Nagar station opens."
+  }
+ ],
+ "fares": {
+  "boardWaitMinutes": 3,
+  "sameStationLineChangeMinutes": 5,
+  "puneri": {
+   "slabs": [
+    {
+     "maxKm": 2,
+     "fare": 12
+    },
+    {
+     "maxKm": 4,
+     "fare": 25
+    },
+    {
+     "maxKm": 8,
+     "fare": 37
+    },
+    {
+     "maxKm": 12,
+     "fare": 43
+    },
+    {
+     "maxKm": 18,
+     "fare": 49
+    },
+    {
+     "maxKm": null,
+     "fare": 62
+    }
+   ],
+   "verified": false,
+   "source": "HexaHome Line 3 guide (21 Nov 2026) citing Punekar News; upper bound of each slab assumed inclusive (unconfirmed). Distances are approximate (stations assumed evenly spaced)."
+  },
+  "maha": {
+   "baseFare": 10,
+   "perStop": 1.5,
+   "minFare": 10,
+   "maxFare": 35,
+   "verified": false,
+   "note": "PROTOTYPE ESTIMATE ONLY. Real Maha Metro slabs not yet collected; range Rs 10-35 reported by a blog."
+  }
+ }
+}
